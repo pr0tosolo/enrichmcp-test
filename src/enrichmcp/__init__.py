@@ -61,6 +61,20 @@ except ImportError:  # pragma: no cover - optional dependency
 else:
     has_sqlalchemy = True
 
+# Optional FIBO ontology integration
+has_fibo: bool = False
+try:  # pragma: no cover - optional dependency
+    from .fibo import (  # noqa: F401
+        FIBODomainAgent,
+        FIBOModelGenerator,
+        FIBOParser,
+        fibo_subclass,
+    )
+except ImportError:  # pragma: no cover - optional dependency
+    pass
+else:
+    has_fibo = True
+
 __all__ = [
     "CursorParams",
     "CursorResult",
@@ -92,3 +106,7 @@ __all__ = [
 # Add SQLAlchemy to exports if available
 if has_sqlalchemy:
     __all__.extend(["EnrichSQLAlchemyMixin", "sqlalchemy_lifespan"])
+
+# Add FIBO to exports if available
+if has_fibo:
+    __all__.extend(["FIBODomainAgent", "FIBOModelGenerator", "FIBOParser", "fibo_subclass"])
