@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "name": "FIBO Domain Agent",
+    "instructions": "",
+    "cache_type": "memory",
+    "cache_url": null
+  },
+  "selected_classes": [
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardAccount",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/Cardholder",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardProduct",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCardNetwork",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/PrimaryCardAccountNumber",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/LoanSpecificCustomerAccount"
+  ],
+  "resolver_configs": [
+    {
+      "entity_name": "CardAccount",
+      "resolver_type": "duckdb",
+      "config": {
+        "table_name": "card_accounts"
+      },
+      "field_mapping": {}
+    }
+  ],
+  "ontology_source": "fibo"
+}

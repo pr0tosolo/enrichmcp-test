@@ -1,0 +1,132 @@
+{
+  "metadata": {
+    "name": "FIBO Domain Agent",
+    "instructions": "",
+    "cache_type": "memory",
+    "cache_url": null
+  },
+  "selected_classes": [
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardProduct",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/Cardholder",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCard",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardAccount",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCardAccount",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCardProduct",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/PaymentCard",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/PaymentCardAgreement",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/PrimaryCardAccountNumber",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCardAgreement",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCardNetwork",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardExpirationDate",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardVerificationCodeValue"
+  ],
+  "resolver_configs": [
+    {
+      "entity_name": "CreditCardProduct",
+      "resolver_type": "snowflake",
+      "config": {
+        "mcp_server_url": "ttt",
+        "database": "tt",
+        "table_name": "aeqwfq"
+      },
+      "field_mapping": {}
+    },
+    {
+      "entity_name": "CardProduct",
+      "resolver_type": "duckdb",
+      "config": {
+        "table_name": "card_products"
+      },
+      "field_mapping": {}
+    },
+    {
+      "entity_name": "Cardholder",
+      "resolver_type": "duckdb",
+      "config": {
+        "table_name": "cardholders"
+      },
+      "field_mapping": {}
+    },
+    {
+      "entity_name": "CreditCard",
+      "resolver_type": "duckdb",
+      "config": {
+        "table_name": "credit_cards"
+      },
+      "field_mapping": {}
+    },
+    {
+      "entity_name": "CardAccount",
+      "resolver_type": "duckdb",
+      "config": {
+        "table_name": "card_accounts"
+      },
+      "field_mapping": {}
+    },
+    {
+      "entity_name": "CreditCardAccount",
+      "resolver_type": "duckdb",
+      "config": {
+        "table_name": "credit_card_accounts"
+      },
+      "field_mapping": {}
+    },
+    {
+      "entity_name": "PaymentCard",
+      "resolver_type": "duckdb",
+      "config": {
+        "table_name": "payment_cards"
+      },
+      "field_mapping": {}
+    },
+    {
+      "entity_name": "PaymentCardAgreement",
+      "resolver_type": "duckdb",
+      "config": {
+        "table_name": "payment_card_agreements"
+      },
+      "field_mapping": {}
+    },
+    {
+      "entity_name": "PrimaryCardAccountNumber",
+      "resolver_type": "duckdb",
+      "config": {
+        "table_name": "primary_card_account_numbers"
+      },
+      "field_mapping": {}
+    },
+    {
+      "entity_name": "CreditCardAgreement",
+      "resolver_type": "duckdb",
+      "config": {
+        "table_name": "credit_card_agreements"
+      },
+      "field_mapping": {}
+    },
+    {
+      "entity_name": "CreditCardNetwork",
+      "resolver_type": "duckdb",
+      "config": {
+        "table_name": "credit_card_networks"
+      },
+      "field_mapping": {}
+    },
+    {
+      "entity_name": "CardExpirationDate",
+      "resolver_type": "duckdb",
+      "config": {
+        "table_name": "card_expiration_dates"
+      },
+      "field_mapping": {}
+    },
+    {
+      "entity_name": "CardVerificationCodeValue",
+      "resolver_type": "duckdb",
+      "config": {
+        "table_name": "card_verification_code_values"
+      },
+      "field_mapping": {}
+    }
+  ],
+  "ontology_source": "fibo"
+}

@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "name": "FIBO Domain Agent",
+    "instructions": "",
+    "cache_type": "memory",
+    "cache_url": null
+  },
+  "selected_classes": [
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardAccount",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardProduct",
+    "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCardNetwork"
+  ],
+  "resolver_configs": [],
+  "ontology_source": "fibo"
+}
